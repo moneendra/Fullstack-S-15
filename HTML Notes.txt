@@ -1,0 +1,256 @@
+1)HTML is a web development programming used to create static websites.
+  eg : youtube , cricbuzz , KL ERP...etc.
+
+2)HTML program contains
+  i)HTML program is collection of different tags.
+  ii)Must Maintain Open and Closed tags.
+     eg :
+        <html>.....open tag
+        <html/>....closed tag
+---------------------------------------
+<head>
+<head/>
+---------------------------------------
+3)Structure of HTML program
+       <!Doctype>
+       <html>
+       <title>
+       </title>
+
+       <body>
+
+
+-------------------
+----------------------------
+---------------------------------------
+       </body>
+       </html>
+---------------------------------------
+Varous tags used in web development or web designing:
+---------------------------------------
+Heading tags:
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+<h1>Full Stack web development</h1>
+<h3>Sub Heading</h3>
+--------------------------------------
+my name is gopi I am from cse1 dept
+
+<p>my name is gopi I am from cse1 dept</p>
+--------------------------------------------
+<br>...break or self ended tag<hr>
+
+eg : write an html program to display an employee table with the following details 
+     1)emp id           4)emp image
+     2)emp name         5)edit
+     3)emp salary       6)delete
+ sol)
+<table>....</table>
+<tr>.....</tr>........Table row
+<th>.....</th>........Table Heading
+<td>.....</td>........Table data
+--------------------------------------------
+Image Tag
+
+After creating the folder , place an image into the folder.
+  i have given an image in telegram , download that image and place the image into the foler FSFE S-15
+
+  After paste the image into my folder , kindly check the name of the image
+  eg : my image name is gopi
+
+How to display the image in web page?
+
+<img src=>"nameof theimage along with extension" alt="not found",width=50pxheight=50px>
+
+<img src=>"gopi" alt="not found", width=50px and height=50px>
+
+----------------------------------------------------
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+
+-----------------------------------------------------
+What is CSS?
+
+Cascading Style sheets
+
+used to beautify the HTML pages
+
+How many ways we can apply CSS to an HTML document?
+1 . inline CSS
+2 . internal CSS
+3 . external CSS and for every type allow us to apply various ways to arrange elements in the webpage
+
+1 . CSS to a tag
+2 . CSS to a ID
+3 . CSS to a class
+
+-----------------------------------------------------------
+-----------------------------------------------------------
+
+Flex and Grid in CSS
+
+Flex is a CSS layout used to place HTML elements in flexible positions in web page 
+Ex: place HTML elements in left and right
+    place HTML elements in top and bottom of the web page
+
+Properties : 
+display: flex ;
+flex-direction :left, right, reverse-right ,reverse-left
+Justify content: space around , space between , centre .. 
+flex-wrap: np wrap , wrap , reverse wrap .. 
+Ex : <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column-reverse;
+            justify-content: center;
+            text-align: center;
+            gap: 10px;
+            height: 200px;
+            background-color: aliceblue;
+        }
+        .container div{
+            width: 100px;
+            height: 100px;
+            display: flex;
+            background-color: antiquewhite;
+            text-align: center;
+            line-height: 100px;
+        }
+    </style>    
+</head>
+<body class="container">
+    <h1 style="text-align: center;background-color: coral;">This is an example for flex properties </h1>
+    <div style="display: flex;flex-direction: row;justify-content: space-around;align-items: center;">
+        <div style="background-color: aqua;width: 100px;height: 100px;">Box1</div>
+        <div style="background-color: rgb(29, 208, 148);width: 100px;height: 100px;">Box2</div>
+        <div style="background-color: yellow;width: 100px;height: 100px;">Box3</div>
+    </div>
+</body>
+</html>
+
+------------------------------------------------------------------------
+
+Grid in CSS : It is a layout used to arrange HTML elements in a proper position by using flex
+
+Grid properties :
+
+1) Grid-template-rows
+2) Grid-template-coloumns
+3) Grid-rows
+4) Grid-coloumns
+
+eg : <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            display: grid;
+            grid-template-rows: 10% 80% 10%;
+            grid-template-columns: 15% 70% 15%;
+            height: 100vh;
+        }
+        .header{
+            grid-row: 1/2;
+            grid-column: 1/4;
+            background-color: aqua;
+            text-align: center;
+        }
+        .leftmenu{
+            grid-row: 2/3;
+            grid-column: 1/2;
+            background-color: rgb(21, 225, 65);
+            color: white;
+            text-align: center;
+        }
+        .body{
+            grid-row: 2/3;
+            grid-column: 2/3;
+            background-color: rgb(21, 18, 18);
+            color: white;
+            text-align: center;
+        }
+        .footer{
+            grid-row: 3/4;
+            grid-column: 1/4;
+            background-color: rgb(244, 244, 27);
+            text-align: center;
+        }
+        .rightmenu{
+            grid-row: 2/3;
+            grid-column: 3/4;
+            background-color: rgb(196, 16, 16);
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+         <div class="header">Header</div>
+         <div class="leftmenu">Left Menu</div>
+         <div class="body">Body</div>
+         <div class="footer">Footer</div>
+         <div class="rightmenu">Right Menu</div>
+    </div>
+</body>
+</html>
+
+-----------------------------------------------------------------
+-----------------------------------------------------------------
+
+GIT : Global information Tracker.
+
+GIT is a Distributed Version control system , GITHUB is a software used to store , retrive and process and exchange the information.
+
+step 1) Download and install git into your laptop
+
+step 2) Check git version after successful installation
+             to check version open command prompt ( Windows + R ) there you type cmd then type git --version
+
+step 3) Create a folder with the name Data
+
+Open that folder with vscode in vscode , open the terminal*Make sure your terminal in the cmd mode or not*
+            List of the commands used to transfer the data from local system to remote system
+
+Create a Repo.Repo means a folder we have 2 types of Repos  1.Local Repo
+                                                            2.Remote Repo
+ 
+List of the commands used in terminal:
+
+1 . git init(after using this command a , md file is created in localRepo , sometimes this file may in Hidden Mode, kindly unlock that hidden mode to visible the .Md file 
+
+2 . git config --global user.name"username" what you have given at the time of GitLab account creation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
