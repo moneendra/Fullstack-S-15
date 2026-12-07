@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for Map, Reduce, and Filter in JavaScript</h1>
+    <script>
+        const numbers = [1, 2, 3, 4, 5];
+
+        // Map
+        const squared = numbers.map(x => x * x);
+        console.log("Squared:", squared);
+        document.write("Squared: " , squared , "<br>");
+
+        // Reduce
+        const sum = numbers.reduce((acc, x) => acc + x, 0);
+        console.log("Sum:", sum);
+        document.write("Sum: " , sum , "<br>");
+
+        // Filter
+        const evens = numbers.filter(x => x % 2 === 0);
+        console.log("Evens:", evens);
+        document.write("Evens: " , evens , "<br>");
+    </script>
+</body>
+</html>
